@@ -54,3 +54,28 @@ const clearBtn = document
   .addEventListener("click", function () {
     document.getElementById("history-list").innerHTML = "";
   });
+
+const copy = document.querySelectorAll(".copy-btn");
+
+for (let i = 0; i < copy.length; i++) {
+  copy[i].addEventListener("click", function (e) {
+    let copied = parseInt(document.getElementById("copied").innerText);
+    copied++;
+    console.log(copied);
+
+    const cardContainer = e.target.closest(".card-items");
+    const cardNumber = cardContainer.querySelector(".card-num").innerText;
+
+    // copying the number
+    const ta = document.createElement("textarea");
+    ta.value = cardNumber.trim();
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+
+    // update the count
+    alert("Number is copied " + cardNumber);
+    document.getElementById("copied").innerText = copied;
+  });
+}
