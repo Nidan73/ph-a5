@@ -9,10 +9,71 @@
       rel="stylesheet"
       type="text/css"
     />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Emergency Hotline</title>
   </head>
   <body class="hind-madurai">
-    <head> </head>
+    <header class="bg-white">
+      <div
+        class="head-parent flex justify-between items-center px-4 lg:px-[60px] py-3 lg:py-[24px]"
+      >
+        <div class="flex items-center gap-2">
+          <img
+            class="w-8 h-8 lg:w-[3.125rem] lg:h-[3.125rem]"
+            src="assets/logo.png"
+            alt="Logo"
+          />
+          <h2 class="font-bold text-green-600 text-sm lg:text-lg">
+            Emergency <br />
+            Service
+          </h2>
+        </div>
+        <div class="flex items-center gap-2 lg:gap-4 p-2 lg:p-6">
+          <div
+            class="flex items-center gap-1 lg:gap-2 px-3 py-1.5 bg-green-50 rounded-full"
+          >
+            <span class="font-semibold text-xs lg:text-base">0</span>
+            <i class="fa-solid fa-heart text-red-500 text-xs lg:text-base"></i>
+          </div>
+
+          <div
+            class="flex items-center gap-1 lg:gap-2 px-3 py-1.5 bg-green-50 rounded-full"
+          >
+            <span class="font-semibold text-xs lg:text-base">100</span>
+            <i
+              class="fa-solid fa-star text-yellow-500 text-xs lg:text-base"
+            ></i>
+          </div>
+          <button
+            class="flex items-center gap-1 lg:gap-2 px-3 lg:px-6 py-1.5 bg-green-600 text-white rounded-full font-semibold hover:bg-green-700 text-xs lg:text-base"
+          >
+            <span>0 Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="hero-banner text-white flex flex-col gap-1 justify-center items-center mb-1 bg-[linear-gradient(90deg,rgba(1,49,35,1),rgba(0,103,71,1)_50%,rgba(1,50,35,1)_100%)] w-full h-60 px-14 py-3"
+      >
+        <img
+          class="w-[5.75rem] h-[5.75rem]"
+          src="assets/logo-dark.png"
+          alt=""
+        />
+        <h1 class="font-bold text-2xl lg:text-3xl text-center">
+          Emergency Service Directory
+        </h1>
+        <p class="text-xs lg:text-sm max-w-[56rem] mx-auto text-center">
+          Government Emergency Services at Your Fingertip – A Project by
+          Government of the People’s Republic of Bangladesh
+        </p>
+      </div>
+    </header>
+    <div class="Body-container bg-[#f5fff6]"></div>
   </body>
 </html>
